@@ -1,1 +1,1 @@
-This Wiki is going to be the process journal for my Quake map.
+This Wiki is going to be the process journal for my Quake map. Use the navigation links on the sidebar to access more information about each step of my design process.
