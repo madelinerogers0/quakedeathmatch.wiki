@@ -1,1 +1,1 @@
-Welcome to the quakedeathmatch wiki!
+This Wiki is going to be the process journal for my Quake map.
