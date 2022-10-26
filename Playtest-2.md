@@ -1,0 +1,1 @@
+Based on the feedback from the last playtesting, I was able to make improvements. The long, open spaces became shorter and filled with objects and the scale of the map was smaller. I thought the outside part of the map added a lot to the aesthetic and mobility of the level so I made sure to keep those areas smaller but also beneficial for gameplay.
