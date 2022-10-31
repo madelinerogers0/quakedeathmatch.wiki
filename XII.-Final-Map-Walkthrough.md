@@ -1,1 +1,1 @@
-At this point my map is finished and it's able to be downloaded by going to releases. (https://github.com/madelinerogers0/quakedeathmatch/releases/tag/v1.0.0)
+At this point my map is finished and it's able to be downloaded by going to [Releases](https://github.com/madelinerogers0/quakedeathmatch/releases/tag/v1.0.0). 
